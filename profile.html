@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediConnect | Patient Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="profile-page">
+
+    <header class="profile-header">
+        <h2>Medi<span>Connect</span></h2>
+        <a href="dashboard.html">← Back to Dashboard</a>
+    </header>
+
+    <main class="profile-container">
+
+        <div class="profile-heading">
+            <p>MY ACCOUNT</p>
+            <h1>Patient Profile</h1>
+            <span>View and manage your personal information.</span>
+        </div>
+
+        <section class="profile-card">
+
+            <div class="profile-avatar">P</div>
+
+            <h2 id="displayName">Demo Patient</h2>
+            <p>Patient Account</p>
+
+            <hr>
+
+            <h3>Personal Information</h3>
+
+            <form id="profileForm">
+
+                <div class="profile-form-grid">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter phone number"
+                            pattern="[0-9]{10}"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input
+                            type="date"
+                            id="dob"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender">
+                            <option value="">Select</option>
+                            <option>Female</option>
+                            <option>Male</option>
+                            <option>Other</option>
+                            <option>Prefer not to say</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input
+                            type="text"
+                            id="city"
+                            placeholder="Enter city"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea
+                        id="address"
+                        rows="3"
+                        placeholder="Enter your address"
+                    ></textarea>
+                </div>
+
+                <div class="profile-actions">
+
+                    <button type="submit" class="save-button">
+                        Save Changes
+                    </button>
+
+                    <button type="reset" class="reset-button">
+                        Reset
+                    </button>
+
+                </div>
+
+                <p id="saveMessage" class="save-message"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Help | MediConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="emergency-container">
+
+        <header class="emergency-header">
+            <div>
+                <h1>Emergency & Help Center</h1>
+                <p>Important information when you need assistance</p>
+            </div>
+            <a href="index.html" class="back-link">← Dashboard</a>
+        </header>
+
+        <section class="emergency-alert">
+            <h2>Need Emergency Assistance?</h2>
+            <p>
+                If someone is in immediate danger or needs urgent medical
+                attention, contact emergency services.
+            </p>
+            <a href="tel:112" class="emergency-call-button">
+                Call Emergency Services — 112
+            </a>
+            <small>India's emergency response number</small>
+        </section>
+
+        <section class="emergency-section">
+            <h2>Important Helpline Numbers</h2>
+
+            <div class="helpline-grid">
+                <div class="helpline-card">
+                    <span>🚨</span>
+                    <h3>Emergency Response</h3>
+                    <p>112</p>
+                    <a href="tel:112">Call 112</a>
+                </div>
+
+                <div class="helpline-card">
+                    <span>🚑</span>
+                    <h3>Ambulance</h3>
+                    <p>108</p>
+                    <a href="tel:108">Call 108</a>
+                </div>
+
+                <div class="helpline-card">
+                    <span>👮</span>
+                    <h3>Police</h3>
+                    <p>112</p>
+                    <a href="tel:112">Call 112</a>
+                </div>
+
+                <div class="helpline-card">
+                    <span>🔥</span>
+                    <h3>Fire Emergency</h3>
+                    <p>112</p>
+                    <a href="tel:112">Call 112</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="emergency-section">
+            <h2>Personal Emergency Contact</h2>
+            <p class="emergency-subtitle">
+                Save a trusted person's contact information on this device.
+            </p>
+
+            <form id="emergencyContactForm">
+                <label for="contactName">Contact Name</label>
+                <input type="text" id="contactName"
+                    placeholder="Enter contact name" required>
+
+                <label for="contactPhone">Phone Number</label>
+                <input type="tel" id="contactPhone"
+                    placeholder="Enter phone number" required>
+
+                <button type="submit">Save Emergency Contact</button>
+            </form>
+
+            <div id="savedEmergencyContact"></div>
+        </section>
+
+        <section class="emergency-section">
+            <h2>Basic First-Aid Guidance</h2>
+
+            <div class="first-aid-card">
+                <h3>Burns</h3>
+                <p>Cool a minor burn under cool running water for 20 minutes.
+                Do not apply ice, butter, or creams. Seek medical help for
+                serious burns.</p>
+            </div>
+
+            <div class="first-aid-card">
+                <h3>Bleeding</h3>
+                <p>For serious bleeding, apply firm, continuous pressure with
+                a clean cloth or dressing and seek urgent medical help.</p>
+            </div>
+
+            <div class="first-aid-card">
+                <h3>Unconscious Person</h3>
+                <p>Call emergency services immediately. Follow the emergency
+                operator's instructions. Do not give food or drink.</p>
+            </div>
+
+            <div class="first-aid-card">
+                <h3>Choking</h3>
+                <p>Call emergency services if the person cannot breathe,
+                speak, or cough effectively. Follow instructions from
+                emergency responders.</p>
+            </div>
+        </section>
+
+        <section class="emergency-note">
+            <h3>Important Reminder</h3>
+            <p>
+                This page provides general educational information. It does
+                not replace professional medical care or emergency services.
+                In an emergency, contact trained responders.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

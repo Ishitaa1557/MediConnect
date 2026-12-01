@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback & Support | MediConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="feedback-container">
+
+        <header class="feedback-header">
+            <div>
+                <h1>Feedback & Support</h1>
+                <p>Your feedback helps us improve MediConnect.</p>
+            </div>
+            <a href="index.html" class="back-link">← Dashboard</a>
+        </header>
+
+        <section class="feedback-banner">
+            <h2>We value your feedback!</h2>
+            <p>Share your experience and help us make MediConnect better.</p>
+        </section>
+
+        <section class="feedback-form-section">
+
+            <h2>Submit Your Feedback</h2>
+
+            <form id="feedbackForm">
+
+                <label for="feedbackName">Your Name</label>
+                <input
+                    type="text"
+                    id="feedbackName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="feedbackCategory">Feedback Category</label>
+                <select id="feedbackCategory" required>
+                    <option value="">Select category</option>
+                    <option value="Suggestion">Suggestion</option>
+                    <option value="Bug Report">Bug Report</option>
+                    <option value="User Experience">User Experience</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label>Rate Your Experience</label>
+
+                <div class="rating-stars">
+                    <input type="radio" name="rating" id="star5" value="5">
+                    <label for="star5">★</label>
+
+                    <input type="radio" name="rating" id="star4" value="4">
+                    <label for="star4">★</label>
+
+                    <input type="radio" name="rating" id="star3" value="3">
+                    <label for="star3">★</label>
+
+                    <input type="radio" name="rating" id="star2" value="2">
+                    <label for="star2">★</label>
+
+                    <input type="radio" name="rating" id="star1" value="1">
+                    <label for="star1">★</label>
+                </div>
+
+                <label for="feedbackMessage">Your Message</label>
+                <textarea
+                    id="feedbackMessage"
+                    rows="5"
+                    placeholder="Write your feedback or suggestions..."
+                    required
+                ></textarea>
+
+                <button type="submit">Submit Feedback</button>
+
+            </form>
+
+        </section>
+
+        <section class="feedback-history-section">
+
+            <h2>My Feedback History</h2>
+
+            <div id="feedbackHistory"></div>
+
+        </section>
+
+        <section class="support-info">
+            <h3>Need Help?</h3>
+            <p>
+                This is a frontend demonstration. Feedback is saved only
+                in this browser and is not sent to a support team.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

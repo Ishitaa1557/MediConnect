@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediConnect | Medicine Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="medicine-page">
+
+    <!-- Header -->
+    <header class="medicine-header">
+        <h2>Medi<span>Connect</span></h2>
+        <a href="dashboard.html">← Back to Dashboard</a>
+    </header>
+
+
+    <main class="medicine-container">
+
+        <!-- Page Heading -->
+        <section class="medicine-heading">
+            <p>HEALTH MANAGEMENT</p>
+            <h1>Medicine Tracker</h1>
+            <span>Organise your medicine schedule in one place.</span>
+        </section>
+
+
+        <!-- Add Medicine Form -->
+        <section class="medicine-form-card">
+
+            <h2>+ Add New Medicine</h2>
+
+            <form id="medicineForm">
+
+                <div class="medicine-form-grid">
+
+                    <div class="medicine-field">
+                        <label for="medicineName">Medicine Name</label>
+                        <input
+                            type="text"
+                            id="medicineName"
+                            placeholder="Enter medicine name"
+                            required
+                        >
+                    </div>
+
+                    <div class="medicine-field">
+                        <label for="medicineSchedule">Schedule</label>
+                        <select id="medicineSchedule" required>
+                            <option value="">Select Schedule</option>
+                            <option value="Morning">Morning</option>
+                            <option value="Afternoon">Afternoon</option>
+                            <option value="Evening">Evening</option>
+                        </select>
+                    </div>
+
+                    <div class="medicine-field">
+                        <label for="startDate">Start Date</label>
+                        <input type="date" id="startDate" required>
+                    </div>
+
+                    <div class="medicine-field">
+                        <label for="endDate">End Date</label>
+                        <input type="date" id="endDate" required>
+                    </div>
+
+                </div>
+
+                <div class="medicine-field">
+                    <label for="medicineNotes">Notes (Optional)</label>
+                    <textarea
+                        id="medicineNotes"
+                        rows="3"
+                        placeholder="Add a note..."
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="medicine-add-button">
+                    Add Medicine
+                </button>
+
+                <p id="medicineMessage" class="medicine-message"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- Medicine Summary -->
+        <section class="medicine-summary">
+
+            <div class="medicine-summary-card">
+                <p>Total Medicines</p>
+                <h2 id="totalMedicines">0</h2>
+            </div>
+
+            <div class="medicine-summary-card">
+                <p>Completed</p>
+                <h2 id="completedMedicines">0</h2>
+            </div>
+
+            <div class="medicine-summary-card">
+                <p>Pending</p>
+                <h2 id="pendingMedicines">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- Medicine List -->
+        <section class="medicine-list-card">
+
+            <div class="medicine-list-heading">
+                <div>
+                    <h2>My Medicines</h2>
+                    <p>Manage your saved medicine entries.</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="searchMedicines"
+                    placeholder="Search medicines..."
+                >
+            </div>
+
+            <div id="medicineList">
+
+                <p class="medicine-empty">
+                    No medicines added yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="medicine-footer">
+        MediConnect © 2026 | Educational Demo
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediConnect | Medical Records</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="records-page">
+
+    <!-- Header -->
+    <header class="records-header">
+        <h2>Medi<span>Connect</span></h2>
+        <a href="dashboard.html">← Back to Dashboard</a>
+    </header>
+
+
+    <main class="records-container">
+
+        <!-- Page Heading -->
+        <section class="records-heading">
+            <p>MY HEALTHCARE</p>
+            <h1>Medical Records</h1>
+            <span>Organise and manage your medical history.</span>
+        </section>
+
+
+        <!-- Add Record Form -->
+        <section class="record-form-card">
+
+            <h2>+ Add New Medical Record</h2>
+
+            <form id="recordsForm">
+
+                <div class="records-form-grid">
+
+                    <div class="record-field">
+                        <label for="recordTitle">Record Title</label>
+                        <input
+                            type="text"
+                            id="recordTitle"
+                            placeholder="e.g. Blood Test Report"
+                            required
+                        >
+                    </div>
+
+                    <div class="record-field">
+                        <label for="recordCategory">Category</label>
+
+                        <select id="recordCategory" required>
+                            <option value="">Select Category</option>
+                            <option value="Blood Test">Blood Test</option>
+                            <option value="Prescription">Prescription</option>
+                            <option value="General Checkup">General Checkup</option>
+                            <option value="X-Ray">X-Ray</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="record-field">
+                        <label for="recordDate">Record Date</label>
+                        <input
+                            type="date"
+                            id="recordDate"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="record-field">
+                    <label for="recordDescription">Description</label>
+
+                    <textarea
+                        id="recordDescription"
+                        rows="3"
+                        placeholder="Enter a short description..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="add-record-button">
+                    Save Medical Record
+                </button>
+
+                <p id="recordMessage" class="record-message"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- Records List -->
+        <section class="records-list-section">
+
+            <div class="records-list-heading">
+
+                <div>
+                    <h2>My Medical History</h2>
+                    <p id="recordCount">0 records found</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="searchRecords"
+                    placeholder="Search records..."
+                >
+
+            </div>
+
+
+            <!-- Records will appear here -->
+            <div id="recordsList" class="records-list">
+
+                <p class="empty-records">
+                    No records added yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="records-footer">
+        MediConnect © 2026 | Educational Demo
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

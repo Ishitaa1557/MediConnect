@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Dashboard | MediConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="health-dashboard">
+
+        <header class="health-header">
+            <div>
+                <h1>Health Overview</h1>
+                <p>Your personal healthcare summary</p>
+            </div>
+            <a href="index.html" class="back-link">← Dashboard</a>
+        </header>
+
+        <section class="health-welcome">
+            <h2>Hello, <span id="healthUserName">Patient</span>!</h2>
+            <p>Here's an overview of your MediConnect account.</p>
+        </section>
+
+        <section class="health-stats">
+            <div class="health-stat-card">
+                <span>📋</span>
+                <h3 id="recordCount">0</h3>
+                <p>Medical Records</p>
+                <a href="records.html">View Records →</a>
+            </div>
+
+            <div class="health-stat-card">
+                <span>💊</span>
+                <h3 id="medicineCount">0</h3>
+                <p>Medicine Entries</p>
+                <a href="medicines.html">View Medicines →</a>
+            </div>
+
+            <div class="health-stat-card">
+                <span>📅</span>
+                <h3 id="appointmentCount">0</h3>
+                <p>Appointments</p>
+                <a href="appointments.html">View Appointments →</a>
+            </div>
+        </section>
+
+        <section class="health-info-section">
+            <h2>Patient Information</h2>
+            <div id="healthProfileInfo">
+                <p>No profile information available yet.</p>
+            </div>
+            <a href="profile.html" class="health-action-link">
+                Edit Profile →
+            </a>
+        </section>
+
+        <section class="health-info-section">
+            <h2>Daily Wellness Checklist</h2>
+            <p class="health-subtitle">
+                Simple reminders for your everyday wellbeing.
+            </p>
+
+            <div class="wellness-item">
+                <input type="checkbox" id="wellness1">
+                <label for="wellness1">Remember to drink water</label>
+            </div>
+
+            <div class="wellness-item">
+                <input type="checkbox" id="wellness2">
+                <label for="wellness2">Take regular screen breaks</label>
+            </div>
+
+            <div class="wellness-item">
+                <input type="checkbox" id="wellness3">
+                <label for="wellness3">Make time for adequate rest</label>
+            </div>
+
+            <div class="wellness-item">
+                <input type="checkbox" id="wellness4">
+                <label for="wellness4">Follow your healthcare professional's guidance</label>
+            </div>
+
+            <p id="wellnessProgress">0 of 4 completed</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

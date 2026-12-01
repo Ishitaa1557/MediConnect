@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Library | MediConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="articles-container">
+
+        <header class="articles-header">
+            <div>
+                <h1>Health Library</h1>
+                <p>Explore health knowledge and wellness awareness.</p>
+            </div>
+            <a href="index.html" class="back-link">← Dashboard</a>
+        </header>
+
+        <section class="articles-banner">
+            <h2>Knowledge is the first step towards better health.</h2>
+            <p>Explore simple, informative health and wellness articles.</p>
+        </section>
+
+        <section class="articles-controls">
+            <input
+                type="text"
+                id="articleSearch"
+                placeholder="Search health topics..."
+            >
+
+            <div class="article-categories">
+                <button class="category-btn active" data-category="All">All</button>
+                <button class="category-btn" data-category="Nutrition">Nutrition</button>
+                <button class="category-btn" data-category="Fitness">Fitness</button>
+                <button class="category-btn" data-category="Mental Wellness">Mental Wellness</button>
+                <button class="category-btn" data-category="Prevention">Prevention</button>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="articles-section-title">Explore Articles</h2>
+            <div id="articleGrid" class="article-grid"></div>
+        </section>
+
+        <section id="articleReader" class="article-reader" hidden>
+            <button id="closeArticle" class="close-article">
+                ← Back to Articles
+            </button>
+
+            <p id="readerCategory" class="reader-category"></p>
+            <h2 id="readerTitle"></h2>
+            <p id="readerContent"></p>
+        </section>
+
+        <p class="articles-disclaimer">
+            Educational information only. Articles do not replace advice
+            from qualified healthcare professionals.
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

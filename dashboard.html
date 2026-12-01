@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediConnect | Patient Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2 class="dashboard-logo">
+            Medi<span>Connect</span>
+        </h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="profile.html"> My Profile</a>
+            <a href="records.html"> Medical Records</a>
+            <a href="medicines.html"> Medicines</a>
+            <a href="appointments.html"> Appointments</a>
+            <a href="health.html">Health Overview</a>
+            <a href="emergency.html">Emergency & Help Center</a>
+            <a href="articles.html">Health Library</a>
+            <a href="feedback.html">Feedback & Support</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html">← Back to Home</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <!-- Topbar -->
+        <div class="dashboard-topbar">
+            <div>
+                <h2>Patient Dashboard</h2>
+                <p>Your personal healthcare overview</p>
+            </div>
+
+            <div class="patient-info">
+                <div class="patient-avatar">P</div>
+                <span>Patient</span>
+            </div>
+        </div>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <div>
+                <p>WELCOME BACK!</p>
+                <h1>Hello, Patient!! </h1>
+                <span>Here's your health overview for today.</span>
+            </div>
+
+            <div class="welcome-icon"></div>
+
+        </section>
+
+
+        <!-- Statistics Cards -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <div class="stat-icon"></div>
+                <p>Medical Records</p>
+                <h2>08</h2>
+                <span>Total records</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon"></div>
+                <p>Active Medicines</p>
+                <h2>03</h2>
+                <span>Demo entries</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon"></div>
+                <p>Appointments</p>
+                <h2>02</h2>
+                <span>Upcoming visits</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon"></div>
+                <p>Patient Status</p>
+                <h2>Active</h2>
+                <span>Demo account</span>
+            </div>
+
+        </section>
+
+
+        <!-- Lower Dashboard -->
+        <section class="dashboard-grid">
+
+            <!-- Medical Records -->
+            <div class="dashboard-panel">
+
+                <div class="panel-heading">
+                    <h2>Recent Medical Records</h2>
+                    <a href="#">View All</a>
+                </div>
+
+                <div class="record-item">
+                    <div class="record-icon"> </div>
+                    <div>
+                        <h3>Blood Test Report</h3>
+                        <p>10 November 2026</p>
+                    </div>
+                </div>
+
+                <div class="record-item">
+                    <div class="record-icon"></div>
+                    <div>
+                        <h3>General Checkup</h3>
+                        <p>05 November 2026</p>
+                    </div>
+                </div>
+
+                <div class="record-item">
+                    <div class="record-icon"></div>
+                    <div>
+                        <h3>Health Report</h3>
+                        <p>28 October 2026</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Appointments -->
+            <div class="dashboard-panel">
+
+                <div class="panel-heading">
+                    <h2>Upcoming Appointments</h2>
+                    <a href="#">View All</a>
+                </div>
+
+                <div class="appointment-item">
+                    <div class="appointment-date">
+                        <h3>08</h3>
+                        <span>DEC</span>
+                    </div>
+
+                    <div>
+                        <h3>General Consultation</h3>
+                        <p>10:30 AM</p>
+                    </div>
+                </div>
+
+                <div class="appointment-item">
+                    <div class="appointment-date">
+                        <h3>12</h3>
+                        <span>DEC</span>
+                    </div>
+
+                    <div>
+                        <h3>Routine Checkup</h3>
+                        <p>11:00 AM</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Medicine Schedule -->
+        <section class="dashboard-panel medicine-panel">
+
+            <div class="panel-heading">
+                <h2>Medicine Schedule</h2>
+                <a href="#">View All</a>
+            </div>
+
+            <p class="medicine-note">
+                Example medicine schedule for demonstration only.
+            </p>
+
+            <div class="medicine-item">
+                <span> </span>
+                <div>
+                    <h3>Medicine A</h3>
+                    <p>Morning schedule</p>
+                </div>
+                <span class="medicine-status">Scheduled</span>
+            </div>
+
+            <div class="medicine-item">
+                <span></span>
+                <div>
+                    <h3>Medicine B</h3>
+                    <p>Evening schedule</p>
+                </div>
+                <span class="medicine-status">Scheduled</span>
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            MediConnect © 2026 | Educational Demo
+        </footer>
+
+    </main>
+
+</body>
+</html>
